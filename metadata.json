@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix An Tâm — Trợ lý sức khỏe tinh thần",
+  "description": "Báo cáo tiểu luận đầy đủ và nguyên mẫu AI Agent An Tâm cho đề tài 06: Trợ lý sức khỏe tinh thần, tích hợp sơ đồ luồng tương tác, bộ nhớ ngắn hạn theo phiên và nhật ký sử dụng AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
