@@ -920,7 +920,7 @@ export default function App() {
 
     const fallbackToJsonChat = async (): Promise<boolean> => {
       try {
-        const fbResp = await fetch("[https://public.skibidichung.workers.dev](https://public.skibidichung.workers.dev)", {
+        const fbResp = await fetch("https://public.skibidichung.workers.dev", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           signal: abortController.signal,
