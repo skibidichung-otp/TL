@@ -949,7 +949,7 @@ export default function App() {
     };
 
     try {
-      const response = await fetch("[https://public.skibidichung.workers.dev](https://public.skibidichung.workers.dev)", {
+      const response = await fetch("https://public.skibidichung.workers.dev", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         signal: abortController.signal,
